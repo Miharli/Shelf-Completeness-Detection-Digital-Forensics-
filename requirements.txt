@@ -1,0 +1,7 @@
+opencv-python
+numpy
+pandas
+streamlit
+matplotlib
+# opsional, hanya untuk backend deep learning:
+ultralytics

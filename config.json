@@ -1,0 +1,46 @@
+{
+  "params": {
+    "texture_win": 7,
+    "texture_thresh": 0,
+    "bg_lab": [
+      206.57296,
+      128.36192,
+      144.65536
+    ],
+    "bg_tol": 14,
+    "min_gap_cm": 2.5,
+    "merge_cm": 0.5,
+    "min_height_ratio": 0.6,
+    "col_empty_ratio": 0.8,
+    "model_path": "",
+    "yolo_conf": 0.35,
+    "full_th": 85.0,
+    "low_th": 60.0,
+    "smooth_frames": 7
+  },
+  "shelves": [
+    {
+      "name": "Rak A-03",
+      "roi": [
+        [
+          60,
+          200
+        ],
+        [
+          1220,
+          200
+        ],
+        [
+          1220,
+          520
+        ],
+        [
+          60,
+          520
+        ]
+      ],
+      "width_cm": 116,
+      "height_cm": 32
+    }
+  ]
+}
